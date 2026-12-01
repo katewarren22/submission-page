@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Katebangira Warren - Project Submission</title>
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<!-- External CSS -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER: Name - RegNo - Exam Pass No -->
+<header class="header text-center py-4">
+  <div class="container">
+    <h1 class="fw-bold">KATEBANGIRA WARREN - 26/BCC/BU/R/0001 - YOUR-EXAM-PASS-NO</h1>
+    <p class="lead">Bugema University | Web Project Submission | GitHub: <b>@katewarren22</b></p>
+    <span class="badge bg-danger">Bootstrap + HTML + CSS + JS</span>
+    <span class="badge bg-success">GitHub Pages + Netlify Hosted</span>
+  </div>
+</header>
+
+<div class="container my-5">
+  <div class="row g-4 align-items-stretch">
+
+    <!-- LEFT: PHOTO SWITCH -->
+    <div class="col-md-4">
+      <div class="card profile-card h-100 text-center p-4">
+        <img id="myPhoto" src="warren4.jpeg" class="profile-img mx-auto" alt="Katebangira Warren">
+        <h3 class="mt-3">Katebangira Warren</h3>
+        <p class="text-muted">Reg No: 26/BCC/BU/R/0001<br>Exam Pass: YOUR-EXAM-PASS-NO<br>GitHub: @katewarren22</p>
+        <p class="small">👆 Click photo to switch</p>
+        <button class="btn btn-danger w-100" onclick="switchPhoto()">🔄 Switch Photo</button>
+        <p class="mt-2 small text-muted" id="photoLabel">Photo 1 of 2</p>
+      </div>
+    </div>
+
+    <!-- RIGHT: LINKS -->
+    <div class="col-md-8">
+      <div class="row g-3">
+
+        <!-- WEBSITE 1 -->
+        <div class="col-md-6">
+          <div class="card project-card h-100 p-3">
+            <h4>🌐 MON AMI HOTEL KASESE </h4>
+            <p>MON AMI HOTEL</p>
+            <a href=" https://katewarren22.github.io/katebagirawarren/" target="_blank" class="btn btn-dark w-100 mb-2">🔗 GitHub Pages - Site 1</a>
+            <a href=" https://katebagirawarren.netlify.app/" target="_blank" class="btn btn-success w-100">🚀 Netlify - Site 1</a>
+          </div>
+        </div>
+
+        <!-- WEBSITE 2 -->
+        <div class="col-md-6">
+          <div class="card project-card h-100 p-3">
+            <h4>🌐 MY LIFE MY STORY </h4>
+            <p>WHERE IT ALL BEGINS</p>
+            <a href="https://katewarren22.github.io/MON-AMI-HOTEL/" target="_blank" class="btn btn-dark w-100 mb-2">🔗 GitHub Pages - Site 2</a>
+            <a href="https://mon-ami-hotel.netlify.app/" target="_blank" class="btn btn-success w-100">🚀 Netlify - Site 2</a>
+          </div>
+        </div>
+
+        <!-- ALL LINKS TABLE -->
+        <div class="col-12">
+          <div class="card p-3">
+            <h5>📋 All Submission Links (Clickable)</h5>
+            <div class="table-responsive">
+            <table class="table table-striped">
+              <tr><th>Project</th><th>GitHub Pages</th><th>Netlify</th></tr>
+              <tr><td>Website 1</td><td><a href="https://katewarren22.github.io/katebagirawarren/" target="_blank">Open GitHub Pages</a></td><td><a href="https://katebagirawarren.netlify.app" target="_blank">Open Netlify</a></td></tr>
+              <tr><td>Website 2</td><td><a href="https://katewarren22.github.io/MON-AMI-HOTEL/" target="_blank">Open GitHub Pages</a></td><td><a href="https://mon-ami-hotel.netlify.app/" target="_blank">Open Netlify</a></td></tr>
+              <tr><td>Submission Page</td><td colspan="2"><a href="https://github.com/katewarren22" target="_blank">github.com/katewarren22</a></td></tr>
+            </table>
+            </div>
+            <p><b>GitHub Username:</b> katewarren22</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer class="text-center py-3">
+  <p>© 2026 Katebangira Warren - 26/BCC/BU/R/0001 | Bugema University</p>
+</footer>
+
+<script>
+  // JS: Switch Photo on Click
+  let photos = ["warren4.jpeg", "warren6.jpeg"];
+  let current = 0;
+  function switchPhoto(){
+    current = (current + 1) % photos.length;
+    document.getElementById("myPhoto").src = photos[current];
+    document.getElementById("photoLabel").innerText = "Photo " + (current + 1) + " of 2";
+  }
+  // Also switch when clicking the image itself
+  document.getElementById("myPhoto").addEventListener("click", switchPhoto);
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
